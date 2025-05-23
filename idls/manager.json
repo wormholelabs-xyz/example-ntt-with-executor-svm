@@ -1,0 +1,43 @@
+{
+  "address": "nttiK1SepaQt6sZ4WGW5whvc9tEnGXGxuKeptcQPCcS",
+  "metadata": {
+    "name": "example_native_token_transfers",
+    "version": "3.0.0",
+    "spec": "0.1.0"
+  },
+  "instructions": [],
+  "accounts": [
+    {
+      "name": "NttManagerPeer",
+      "discriminator": [68, 173, 180, 96, 108, 182, 27, 82]
+    }
+  ],
+  "errors": [],
+  "types": [
+    {
+      "name": "NttManagerPeer",
+      "docs": [
+        "A peer on another chain. Stored in a PDA seeded by the chain id."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "address",
+            "type": {
+              "array": ["u8", 32]
+            }
+          },
+          {
+            "name": "token_decimals",
+            "type": "u8"
+          }
+        ]
+      }
+    }
+  ]
+}
