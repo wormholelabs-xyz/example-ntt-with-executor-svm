@@ -4,7 +4,7 @@ use anchor_lang::prelude::*;
 use executor::{program::Executor, types::RequestForExecutionArgs};
 use manager::accounts::NttManagerPeer;
 
-static OUR_CHAIN: u16 = 1;
+static OUR_CHAIN: u16 = 51;
 
 declare_id!("nex1gkSWtRBheEJuQZMqHhbMG5A45qPU76KqnCZNVHR");
 
